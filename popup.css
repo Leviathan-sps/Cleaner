@@ -1,0 +1,124 @@
+/* small popup, kept plain. one blue accent, mostly white. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 12px 14px 14px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #1d1d1f;
+  background: #fff;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.top h1 {
+  font-size: 16px;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.status {
+  font-size: 13px;
+  color: #555;
+  padding: 6px 8px;
+  background: #f4f4f5;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.status.clean {
+  background: #e9f7ef;
+  color: #1c7a43;
+}
+.status.dirty {
+  background: #fdecec;
+  color: #b3261e;
+}
+
+.urls label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #888;
+  margin: 6px 0 3px;
+}
+.url {
+  font-family: "Consolas", "SF Mono", monospace;
+  font-size: 12px;
+  word-break: break-all;
+  padding: 7px 8px;
+  border: 1px solid #e3e3e6;
+  border-radius: 5px;
+  background: #fafafa;
+  max-height: 78px;
+  overflow-y: auto;
+}
+.url.after {
+  border-color: #cfe3ff;
+  background: #f5f9ff;
+}
+
+.removed {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 10px 0 4px;
+}
+.chip {
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 10px;
+  background: #eef;
+  color: #334;
+  /* tiny lean so the row isnt dead straight */
+  border: 1px solid #dde;
+}
+.chip.utm { background: #fff3e0; border-color: #ffe0b2; }
+.chip.social { background: #e8f0fe; border-color: #cfe0fb; }
+.chip.ads { background: #fdecec; border-color: #f8c9c9; }
+.chip.affiliate { background: #ede7f6; border-color: #d7c9ef; }
+.chip.email { background: #e0f2f1; border-color: #b2dfdb; }
+.chip.other { background: #f0f0f0; border-color: #ddd; }
+
+.btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.btn {
+  flex: 1;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 0;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.btn.primary {
+  background: #1a73e8;
+  color: #fff;
+}
+.btn.primary:not(:disabled):hover {
+  background: #1666cc;
+}
+.btn.ghost {
+  background: #fff;
+  border-color: #d4d4d8;
+  color: #1d1d1f;
+}
+.btn.ghost:not(:disabled):hover {
+  border-color: #aaa;
+}

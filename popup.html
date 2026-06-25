@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Cleaner</title>
+  </head>
+  <body>
+    <header class="top">
+      <img src="icons/icon32.png" alt="" width="22" height="22" />
+      <h1>Cleaner</h1>
+    </header>
+
+    <!-- filled in by popup.js -->
+    <div id="status" class="status">checking this tab…</div>
+
+    <section class="urls">
+      <label>original</label>
+      <div id="before" class="url before"></div>
+      <label>cleaned</label>
+      <div id="after" class="url after"></div>
+    </section>
+
+    <div id="removed" class="removed"></div>
+
+    <div class="btns">
+      <button id="apply" class="btn primary" disabled>Apply to tab</button>
+      <button id="copy" class="btn ghost" disabled>Copy clean link</button>
+    </div>
+
+    <!-- logic first, then the popup wiring -->
+    <script src="clean.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
