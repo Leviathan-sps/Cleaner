@@ -1,0 +1,9 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# packaged builds
+*.zip
+*.crx
+*.pem
